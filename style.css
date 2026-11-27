@@ -138,8 +138,36 @@
             padding: 15px;
             margin-top: 20px;
         }
+        table{
+          
+            background-color:rgb(186, 248, 248);
+          border-collapse: collapse;
+        }
 
         footer a {
             color: white;
             text-decoration: none;
+        }
+
+        #odd{
+            background-color: red;
+        }
+        #even{
+         background-color: azure;
+        }
+        #even :hover{
+            color: blue;
+        }
+        th,td{
+            padding: 10px;
+        }
+        th{
+            background-color:blue;
+        }
+        tr:nth-child(odd){
+            background-color:blueviolet;
+        }
+        tr:nth-child(even)
+        {
+            background-color:beige;
         }
